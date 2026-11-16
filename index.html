@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lash Studio · Extensiones de pestañas</title>
+  <link rel="stylesheet" href="styles/styles.css"/>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">Lash Studio</div>
+
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#reservar">Reservar</a></li>
+      </ul>
+
+      <a href="#reservar" class="btn" style="padding:10px 20px;">Reserva ya</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="hero-eyebrow">
+        Extensiones de pestañas profesionales
+      </p>
+
+      <h1>Mirada que enamora</h1>
+
+      <p>
+        Pestañas naturales, duraderas y diseñadas a tu medida. Despierta cada mañana con una mirada impecable.
+      </p>
+
+      <a href="#reservar" class="btn">Agenda tu cita</a>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="container">
+      <h2>Mis servicios</h2>
+      <p class="subtitle">Elige el look que mejor se adapte a ti</p>
+
+      <div class="services">
+        <div class="card">
+          <div class="icon">✨</div>
+          <h3>Clásico 1:1</h3>
+          <p>Una extensión por pestaña natural. Look elegante y natural para el día a día.</p>
+          <div class="price">Desde $35</div>
+        </div>
+
+        <div class="card">
+          <div class="icon">💫</div>
+          <h3>Volumen Ruso</h3>
+          <p>Abanicos ultra ligeros para un efecto esponjoso, intenso y lleno de volumen.</p>
+          <div class="price">Desde $50</div>
+        </div>
+
+        <div class="card">
+          <div class="icon">🦋</div>
+          <h3>Mega Volumen</h3>
+          <p>Máxima densidad y dramatismo para ocasiones especiales o un look de impacto.</p>
+          <div class="price">Desde $60</div>
+        </div>
+
+        <div class="card">
+          <div class="icon">🌸</div>
+          <h3>Mantenimiento</h3>
+          <p>Rellenos periódicos para mantener tu mirada perfecta y prolongar tus extensiones.</p>
+          <div class="price">Desde $25</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <h2>Galería</h2>
+      <p class="subtitle">Algunos de mis trabajos recientes</p>
+
+      <div class="gallery">
+        <div class="ph">Foto del trabajo 1</div>
+        <div class="ph">Foto del trabajo 2</div>
+        <div class="ph">Foto del trabajo 3</div>
+        <div class="ph">Foto del trabajo 4</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi">
+    <div class="container about">
+      <div class="img">Foto de la lashista</div>
+
+      <div class="text">
+        <h2>Hola, soy [Tu nombre]</h2>
+
+        <p>
+          Soy lashista certificada con [X] años de experiencia. Me apasiona crear miradas que realcen tu belleza natural,
+          con materiales de alta calidad y un trato cercano, cómodo y personalizado.
+        </p>
+
+        <p>
+          Cada clienta es única, por eso empiezo con una consulta para entender tu estilo, tu forma de ojos y lo que buscas.
+        </p>
+
+        <p><strong>Higiene y seguridad:</strong> trabajo con desinfección estricta, pinzas esterilizadas y productos hipoalergénicos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <h2>Lo que dicen mis clientas</h2>
+      <p class="subtitle">Opiniones reales de quienes ya confiaron en mí</p>
+
+      <div class="quotes">
+        <div class="quote">
+          "Quedé encantada con el resultado. Natural, cómodo y duradero. ¡Repetiré sin duda!"
+          <strong>— María G.</strong>
+        </div>
+
+        <div class="quote">
+          "La atención es excelente y el lugar es muy limpio. Mi mirada nunca se había visto así."
+          <strong>— Lucía R.</strong>
+        </div>
+
+        <div class="quote">
+          "Muy profesional y puntual. Recomendadísima para quien busca volumen sin exagerar."
+          <strong>— Andrea P.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservar" class="booking">
+    <div class="container">
+      <h2>Reserva tu cita</h2>
+      <p>Déjame tus datos y te confirmo tu horario por WhatsApp.</p>
+
+      <form id="form">
+        <input type="text" id="nombre" placeholder="Tu nombre" required />
+        <input type="tel" id="tel" placeholder="Tu WhatsApp" required>
+
+        <select id="servicio" required>
+          <option value="">Selecciona un servicio</option>
+          <option>Clásico 1:1</option>
+          <option>Volumen Ruso</option>
+          <option>Mega Volumen</option>
+          <option>Mantenimiento</option>
+        </select>
+
+        <input type="date" id="fecha" required />
+        <button type="submit">Solicitar cita</button>
+      </form>
+
+      <div class="msg" id="msg"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="logo">Lash Studio</span>
+    <p>[Tu dirección] · [Horario de atención] · [Teléfono]</p>
+    <p style="margin-top:10px;opacity:.7;">© 2026 Lash Studio. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="wa" href="https://wa.me/520000000000" target="_blank" title="Escríbeme por WhatsApp">💬</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
